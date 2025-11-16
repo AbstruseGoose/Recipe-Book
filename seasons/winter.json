@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Peppermint Mocha",
+    "category": "Lattes",
+    "ingredients": [
+      "2 pumps mocha",
+      "1 pump peppermint",
+      "Double shot espresso",
+      "Steamed milk",
+      "Whipped cream + candy cane dust"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "Gingerbread Latte",
+    "category": "Lattes",
+    "ingredients": [
+      "2 pumps gingerbread",
+      "1 pump brown sugar",
+      "Double shot espresso",
+      "Milk"
+    ],
+    "notes": "Cinnamon sprinkle optional"
+  },
+  {
+    "name": "Cranberry Orange Refresher",
+    "category": "Refreshers",
+    "ingredients": [
+      "2 pumps cranberry",
+      "1 pump orange",
+      "Green tea base or lemonade",
+      "Ice"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "Cookie Butter Frappe",
+    "category": "Frappes",
+    "ingredients": [
+      "Cookie butter base",
+      "1 pump vanilla",
+      "Whipped cream",
+      "Cookie crumble topping"
+    ],
+    "notes": ""
+  }
+]

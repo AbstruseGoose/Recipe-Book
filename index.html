@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+  />
+  <title>Brewtopia Recipe Book</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="app" class="swipe-area">
+    <header id="header">
+      <!-- Tap this title 5x to open admin PIN -->
+      <h1 id="title">Brewtopia Recipe Book</h1>
+      <p id="seasonLabel"></p>
+    </header>
+
+    <!-- Main recipe list -->
+    <main id="recipeList"></main>
+
+    <!-- Right-side pastel tabs -->
+    <aside id="tabs">
+      <button class="tab spring" data-season="spring" onclick="loadSeason('spring')">Spring</button>
+      <button class="tab summer" data-season="summer" onclick="loadSeason('summer')">Summer</button>
+      <button class="tab fall" data-season="fall" onclick="loadSeason('fall')">Fall</button>
+      <button class="tab winter" data-season="winter" onclick="loadSeason('winter')">Winter</button>
+    </aside>
+
+    <!-- Floating add button (admin only) -->
+    <button id="fabAdd" onclick="openAddRecipe()">+</button>
+  </div>
+
+  <!-- Admin modal -->
+  <div id="adminModal" class="modal">
+    <div class="modal-content">
+      <h2 id="adminModalTitle">Add / Edit Recipe</h2>
+
+      <label for="rName">Name</label>
+      <input id="rName" placeholder="Drink name" />
+
+      <label for="rCategory">Category</label>
+      <input id="rCategory" placeholder=" e.g. Latte, Lotus, Frappe, Refresher" />
+
+      <label for="rIngredients">Ingredients</label>
+      <textarea id="rIngredients" placeholder="One ingredient per line"></textarea>
+
+      <label for="rNotes">Notes (optional)</label>
+      <textarea id="rNotes" placeholder="Topping, barista notes, etc."></textarea>
+
+      <label for="rImage">Photo (optional)</label>
+      <input type="file" accept="image/*" id="rImage" onchange="handleImageUpload(event)" />
+
+      <div class="modal-actions">
+        <button class="btn primary" onclick="saveRecipe()">Save</button>
+        <button class="btn" onclick="closeAdmin()">Cancel</button>
+        <button class="btn danger" onclick="deleteRecipe()">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

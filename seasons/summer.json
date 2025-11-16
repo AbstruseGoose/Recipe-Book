@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Strawberry Lemonade Lotus",
+    "category": "Lotus",
+    "ingredients": [
+      "Pink lotus",
+      "2 pumps strawberry",
+      "Lemonade base",
+      "Ice"
+    ],
+    "notes": "Add lemon wheel"
+  },
+  {
+    "name": "Peach Ring Energy",
+    "category": "Lotus",
+    "ingredients": [
+      "White lotus",
+      "2 pumps peach",
+      "1 pump raspberry",
+      "Sparkling water"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "S’mores Frappe",
+    "category": "Frappes",
+    "ingredients": [
+      "Chocolate base",
+      "1 pump marshmallow",
+      "Crushed graham crackers",
+      "Whip + chocolate drizzle"
+    ],
+    "notes": "Graham rim optional"
+  },
+  {
+    "name": "Orange Creamsicle Latte",
+    "category": "Lattes",
+    "ingredients": [
+      "1 pump orange",
+      "2 pumps vanilla",
+      "Double shot espresso",
+      "Milk"
+    ],
+    "notes": "Tastes like a creamsicle"
+  }
+]

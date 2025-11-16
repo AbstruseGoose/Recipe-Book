@@ -1,0 +1,247 @@
+/* Global */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #141414;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #ffffff;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* App layout (portrait, right tabs) */
+#app {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Header */
+#header {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 120px; /* leave room for tabs */
+  background: #141414;
+  z-index: 5;
+  padding: 12px 16px 4px 16px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+#title {
+  margin: 0;
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+#seasonLabel {
+  margin: 4px 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Recipe list area */
+#recipeList {
+  flex: 1;
+  margin-top: 70px; /* header space */
+  padding: 16px;
+  padding-right: 140px; /* avoid under tabs */
+  overflow-y: auto;
+}
+
+/* Tabs on the right */
+#tabs {
+  width: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  position: fixed;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  padding: 10px 10px 10px 0;
+}
+
+.tab {
+  border: none;
+  padding: 20px 6px;
+  margin: 6px 0;
+  border-radius: 16px 0 0 16px;
+  font-size: 1rem;
+  text-align: center;
+  cursor: pointer;
+  color: #000;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+
+/* Pastel colors */
+.spring {
+  background: #ffc5d9;
+}
+.summer {
+  background: #ffe9a8;
+}
+.fall {
+  background: #f4c28d;
+}
+.winter {
+  background: #cde7f0;
+}
+
+.tab:hover {
+  opacity: 0.9;
+}
+
+.tab.active {
+  transform: translateX(-6px);
+  box-shadow: -4px 0 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Recipe cards */
+.recipeCard {
+  background: #1d1d1d;
+  padding: 16px;
+  border-radius: 16px;
+  margin-bottom: 12px;
+  border: 1px solid #252525;
+}
+
+.recipeCard h2 {
+  margin: 0 0 4px;
+  font-size: 1.2rem;
+}
+
+.recipeCard p {
+  margin: 2px 0;
+  font-size: 0.95rem;
+}
+
+.recipeCard em {
+  opacity: 0.8;
+}
+
+/* Drink image */
+.drinkImage {
+  display: block;
+  margin-top: 8px;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+/* Floating add button (admin only) */
+#fabAdd {
+  position: fixed;
+  right: 140px;
+  bottom: 32px;
+  background: #00c896;
+  color: #000;
+  font-size: 2.2rem;
+  border: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: none; /* shown in admin mode */
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: none;
+  z-index: 20;
+}
+
+.modal-content {
+  background: #222;
+  padding: 18px 18px 14px;
+  border-radius: 18px;
+  width: 90%;
+  max-width: 480px;
+  margin: 60px auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+.modal-content h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.modal-content label {
+  display: block;
+  font-size: 0.85rem;
+  margin-top: 8px;
+  margin-bottom: 4px;
+  opacity: 0.85;
+}
+
+.modal-content input,
+.modal-content textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #111;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.modal-content textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+
+.modal-actions {
+  display: flex;
+  margin-top: 12px;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 999px;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #00c896;
+  color: #000;
+  font-weight: 600;
+}
+
+.btn.danger {
+  background: #c94242;
+  color: #fff;
+}
+
+/* Swipe area */
+.swipe-area {
+  touch-action: pan-y;
+}
+
+/* Scrollbar (just to look nicer on tablet) */
+#recipeList::-webkit-scrollbar {
+  width: 6px;
+}
+#recipeList::-webkit-scrollbar-track {
+  background: #111;
+}
+#recipeList::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}

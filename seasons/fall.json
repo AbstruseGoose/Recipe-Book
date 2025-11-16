@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Pumpkin Pie Latte",
+    "category": "Lattes",
+    "ingredients": [
+      "2 pumps pumpkin",
+      "1 pump vanilla",
+      "Double shot espresso",
+      "Steamed milk",
+      "Pumpkin spice topping"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "Maple Brown Sugar Latte",
+    "category": "Lattes",
+    "ingredients": [
+      "2 pumps maple",
+      "1 pump brown sugar cinnamon",
+      "Double shot espresso",
+      "Milk"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "Caramel Apple Refresher",
+    "category": "Refreshers",
+    "ingredients": [
+      "2 pumps apple",
+      "1 pump caramel",
+      "Green tea or lemonade base",
+      "Ice"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "Chai Pumpkin Frappe",
+    "category": "Frappes",
+    "ingredients": [
+      "Chai base",
+      "1 pump pumpkin",
+      "Cream base",
+      "Whipped cream + cinnamon"
+    ],
+    "notes": ""
+  }
+]

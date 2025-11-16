@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Honey Lavender Latte",
+    "category": "Lattes",
+    "ingredients": [
+      "2 pumps lavender",
+      "1 pump honey",
+      "Double shot espresso",
+      "Steamed milk"
+    ],
+    "notes": "Top with honey drizzle"
+  },
+  {
+    "name": "Blueberry Muffin Latte",
+    "category": "Lattes",
+    "ingredients": [
+      "2 pumps blueberry",
+      "1 pump vanilla",
+      "Double shot espresso",
+      "Milk of choice"
+    ],
+    "notes": "Whipped cream optional"
+  },
+  {
+    "name": "Cucumber Mint Refresher",
+    "category": "Refreshers",
+    "ingredients": [
+      "Cucumber syrup",
+      "Mint syrup",
+      "Green tea base",
+      "Ice"
+    ],
+    "notes": "Add fresh cucumber slice"
+  },
+  {
+    "name": "Strawberry Cold Foam Cold Brew",
+    "category": "Cold Brew",
+    "ingredients": [
+      "Cold brew",
+      "2 pumps strawberry",
+      "Homemade strawberry cold foam"
+    ],
+    "notes": "Serve with strawberry dust"
+  }
+]
